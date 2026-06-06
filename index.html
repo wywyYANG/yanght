@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>杨浩通 - 包装设计师 | 个人作品集</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">YHT</span>
+                <span class="logo-subtitle">DESIGN</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="切换导航">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">首页</a></li>
+                <li><a href="#about" class="nav-link">关于</a></li>
+                <li><a href="#portfolio" class="nav-link">作品集</a></li>
+                <li><a href="#contact" class="nav-link">联系</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 头部区域 -->
+    <header class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-grid-pattern"></div>
+        <div class="hero-orb orb-1"></div>
+        <div class="hero-orb orb-2"></div>
+        <div class="hero-orb orb-3"></div>
+        <div class="hero-noise"></div>
+
+        <!-- 粒子效果 -->
+        <div class="particles-container">
+            <div class="particle" style="--i: 0"></div>
+            <div class="particle" style="--i: 1"></div>
+            <div class="particle" style="--i: 2"></div>
+            <div class="particle" style="--i: 3"></div>
+            <div class="particle" style="--i: 4"></div>
+            <div class="particle" style="--i: 5"></div>
+            <div class="particle" style="--i: 6"></div>
+            <div class="particle" style="--i: 7"></div>
+            <div class="particle" style="--i: 8"></div>
+            <div class="particle" style="--i: 9"></div>
+            <div class="particle" style="--i: 10"></div>
+            <div class="particle" style="--i: 11"></div>
+            <div class="particle" style="--i: 12"></div>
+            <div class="particle" style="--i: 13"></div>
+            <div class="particle" style="--i: 14"></div>
+        </div>
+
+        <!-- PORTFOLIO大文字 -->
+        <div class="hero-portfolio-text" id="portfolioText">
+            <span class="portfolio-line line-1">
+                <span class="letter">P</span>
+                <span class="letter">O</span>
+                <span class="letter">R</span>
+                <span class="letter">T</span>
+            </span>
+            <span class="portfolio-line line-2">
+                <span class="letter">F</span>
+                <span class="letter">O</span>
+                <span class="letter">L</span>
+                <span class="letter">I</span>
+                <span class="letter">O</span>
+            </span>
+            <div class="portfolio-star">
+                <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3">
+                    <polygon points="50,0 61,35 98,35 68,57 79,91 50,70 21,91 32,57 2,35 39,35"/>
+                </svg>
+            </div>
+        </div>
+
+        <!-- 右侧信息 -->
+        <div class="hero-info-right">
+            <div class="hero-info-content">
+                <span class="info-small">SENIOR</span>
+                <span class="info-small">GRAPHIC DESIGN</span>
+                <span class="info-year">PRESENT</span>
+                <span class="info-version">设计作品集</span>
+                <div class="info-decoration">
+                    <span class="spark">✦</span>
+                    <span class="spark">✦</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 十字装饰 -->
+        <div class="hero-cross"></div>
+
+        <div class="container">
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>SCROLL DOWN</span>
+            </div>
+        </div>
+
+        <!-- 右上角数位板 -->
+        <div class="hero-tablet-corner">
+            <div class="tablet-wrap">
+                <div class="tablet-device">
+                    <div class="tablet-screen">
+                        <svg class="drawing-canvas" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid meet">
+                            <path class="draw-stroke" d="M 40 100 Q 80 60, 120 100 T 200 100 T 280 80" 
+                                  fill="none" stroke="#60a5fa" stroke-width="3" stroke-linecap="round"/>
+                            <path class="draw-stroke-glow" d="M 40 100 Q 80 60, 120 100 T 200 100 T 280 80" 
+                                  fill="none" stroke="#3b82f6" stroke-width="8" stroke-linecap="round" opacity="0.3"/>
+                        </svg>
+                        <div class="tablet-cursor"></div>
+                    </div>
+                    <div class="tablet-controls">
+                        <div class="control-ring"></div>
+                        <div class="control-buttons">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="stylus-pen">
+                    <div class="pen-body"></div>
+                    <div class="pen-tip"></div>
+                    <div class="pen-glow"></div>
+                </div>
+                <div class="tablet-glow"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 关于我 -->
+    <section class="section about-compact" id="about">
+        <div class="container">
+            <div class="about-header">
+                <span class="section-tag">ABOUT ME</span>
+                <h2 class="section-title">关于我</h2>
+            </div>
+            <div class="about-grid">
+                <!-- 左侧：个人简介 + 技能标签 -->
+                <div class="about-intro">
+                    <div class="about-profile">
+                        <div class="about-avatar">
+                            <span>YHT</span>
+                        </div>
+                        <div class="about-meta">
+                            <h3>杨浩通</h3>
+                            <p>平面设计师 / 包装设计师</p>
+                        </div>
+                    </div>
+                    <p class="about-text">
+                        具备活跃的创意思维，熟练掌握Photoshop、Illustrator、CorelDRAW等设计工具，
+                        并创新性地结合即梦AI、Nano Banana等AI技术进行绘图辅助设计。
+                        工作有耐心，乐于探索和学习新技能，通过持续学习和实践探索，不断提升自我能力。
+                    </p>
+                    <div class="about-skills">
+                        <span class="skill-tag">PS</span>
+                        <span class="skill-tag">AI</span>
+                        <span class="skill-tag">CDR</span>
+                        <span class="skill-tag">ESKO</span>
+                        <span class="skill-tag">AI绘图</span>
+                    </div>
+                </div>
+
+                <!-- 右侧：经历时间线 -->
+                <div class="about-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2024.07 - 至今</span>
+                            <h4>包装设计师</h4>
+                            <p>四川嘉创华彩包装有限公司</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2023.06 - 2023.11</span>
+                            <h4>设计师助理</h4>
+                            <p>成都万事兴包装彩印有限公司</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2020 - 2024</span>
+                            <h4>本科 · 视觉传达设计</h4>
+                            <p>北海艺术设计学院</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">荣誉奖项</span>
+                            <h4>设计竞赛获奖</h4>
+                            <p>中国包装创意设计大赛 / 米兰设计周</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品集 - 第二板块 -->
+    <section class="section portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">PORTFOLIO</span>
+                <h2 class="section-title">我的作品</h2>
+                <p class="section-desc">精心挑选的设计作品展示</p>
+            </div>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="packaging">包装设计</button>
+                <button class="filter-btn" data-filter="graphic">平面设计</button>
+                <button class="filter-btn" data-filter="brand">品牌设计</button>
+                <button class="filter-btn" data-filter="ai">AI设计</button>
+            </div>
+
+            <!-- 水果包装 - 拼图 -->
+            <div class="portfolio-category" data-category="packaging">
+                <h3 class="category-title">水果包装设计</h3>
+                <!-- 第1组：6张3×2 -->
+                <div class="portfolio-collage fruit-grid-3x2">
+                    <div class="collage-item" data-index="0">
+                        <img src="images/1.png" alt="水果包装1" loading="lazy">
+                    </div>
+                    <div class="collage-item" data-index="1">
+                        <img src="images/2.png" alt="水果包装2" loading="lazy">
+                    </div>
+                    <div class="collage-item" data-index="2">
+                        <img src="images/3.png" alt="水果包装3">
+                    </div>
+                    <div class="collage-item" data-index="3">
+                        <img src="images/4.png" alt="水果包装4">
+                    </div>
+                    <div class="collage-item" data-index="4">
+                        <img src="images/5.png" alt="水果包装5">
+                    </div>
+                    <div class="collage-item" data-index="5">
+                        <img src="images/6.jpg" alt="水果包装6">
+                    </div>
+                </div>
+                <!-- 第2组：4张2×2 -->
+                <div class="portfolio-collage fruit-grid-2x2">
+                    <div class="collage-item" data-index="6">
+                        <img src="images/7.jpg" alt="水果包装7">
+                    </div>
+                    <div class="collage-item" data-index="7">
+                        <img src="images/8.jpg" alt="水果包装8">
+                    </div>
+                    <div class="collage-item" data-index="8">
+                        <img src="images/9.jpg" alt="水果包装9">
+                    </div>
+                    <div class="collage-item" data-index="9">
+                        <img src="images/10.jpg" alt="水果包装10">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 键盘包装 - 拼图 -->
+            <div class="portfolio-category" data-category="packaging">
+                <h3 class="category-title">键盘包装设计</h3>
+                <div class="portfolio-collage keyboard-grid duo">
+                    <div class="collage-item" data-index="0">
+                        <img src="images/jp1.png" alt="键盘包装1">
+                    </div>
+                    <div class="collage-item" data-index="1">
+                        <img src="images/jp2.png" alt="键盘包装2">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 食品包装 - 拼图 -->
+            <div class="portfolio-category" data-category="packaging">
+                <h3 class="category-title">食品包装系列</h3>
+                <div class="portfolio-collage food-pack-grid">
+                    <div class="collage-item" data-index="0">
+                        <img src="images/sp1.jpg" alt="食品包装1" loading="lazy">
+                    </div>
+                    <div class="collage-item" data-index="1">
+                        <img src="images/sp2.jpg" alt="食品包装2" loading="lazy">
+                    </div>
+                    <div class="collage-item" data-index="2">
+                        <img src="images/sp3.jpg" alt="食品包装3" loading="lazy">
+                    </div>
+                    <div class="collage-item" data-index="3">
+                        <img src="images/sp4.jpg" alt="食品包装4" loading="lazy">
+                    </div>
+                    <div class="collage-item collage-fit" data-index="4">
+                        <img src="images/sp5.png" alt="食品包装5" loading="lazy">
+                    </div>
+                    <div class="collage-item collage-fit" data-index="5">
+                        <img src="images/sp6.png" alt="食品包装6" loading="lazy">
+                    </div>
+                    <div class="collage-item collage-fit" data-index="6">
+                        <img src="images/sp7.png" alt="食品包装7" loading="lazy">
+                    </div>
+                    <div class="collage-item collage-fit" data-index="7">
+                        <img src="images/sp8.png" alt="食品包装8" loading="lazy">
+                    </div>
+                    <div class="collage-item collage-fit" data-index="8">
+                        <img src="images/sp9.png" alt="食品包装9" loading="lazy">
+                    </div>
+                    <div class="collage-item collage-fit" data-index="9">
+                        <img src="images/sp10.png" alt="食品包装10" loading="lazy">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 茶叶包装 - 拼图 -->
+            <div class="portfolio-category" data-category="packaging">
+                <h3 class="category-title">茶叶包装设计</h3>
+                <div class="portfolio-collage duo">
+                    <div class="collage-item" data-index="0">
+                        <img src="images/cy1.png" alt="茶叶包装1">
+                    </div>
+                    <div class="collage-item" data-index="1">
+                        <img src="images/cy2.png" alt="茶叶包装2">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 佳贝艾特 - 拼图 -->
+            <div class="portfolio-category" data-category="graphic">
+                <h3 class="category-title">佳贝艾特系列</h3>
+                <!-- 第1排：前两张横向并排放大 -->
+                <div class="portfolio-collage jiabei-grid-row1">
+                    <div class="collage-item" data-index="0">
+                        <img src="images/jb1.jpg" alt="佳贝艾特1">
+                    </div>
+                    <div class="collage-item" data-index="1">
+                        <img src="images/jb2.jpg" alt="佳贝艾特2">
+                    </div>
+                </div>
+                <!-- 第2排：后两张单独一排 -->
+                <div class="portfolio-collage jiabei-grid-row2">
+                    <div class="collage-item" data-index="2">
+                        <img src="images/jb3.jpg" alt="佳贝艾特3">
+                    </div>
+                </div>
+                <!-- 第3排：最后一张 -->
+                <div class="portfolio-collage jiabei-grid-row3">
+                    <div class="collage-item" data-index="3">
+                        <img src="images/jb4.jpg" alt="佳贝艾特4">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 城市文旅 - 拼图 -->
+            <div class="portfolio-category" data-category="graphic">
+                <h3 class="category-title">城市文旅系列</h3>
+                <div class="portfolio-collage city-tourism-grid duo">
+                    <div class="collage-item" data-index="0">
+                        <img src="images/WL1.jpg" alt="城市文旅1">
+                    </div>
+                    <div class="collage-item" data-index="1">
+                        <img src="images/WL2.jpg" alt="城市文旅2">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 三亚亚特兰蒂斯 - 拼图 -->
+            <div class="portfolio-category" data-category="graphic">
+                <h3 class="category-title">三亚·亚特兰蒂斯系列</h3>
+                <div class="portfolio-collage sanya-grid-row1">
+                    <div class="collage-item" data-index="0">
+                        <img src="images/Y1.jpg" alt="三亚1">
+                    </div>
+                </div>
+                <div class="portfolio-collage sanya-grid-row2">
+                    <div class="collage-item" data-index="1">
+                        <img src="images/Y2.jpg" alt="三亚2">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 个人练习 - 拼图 -->
+            <div class="portfolio-category" data-category="graphic">
+                <h3 class="category-title">个人练习系列</h3>
+                <div class="portfolio-collage personal-practice-grid duo">
+                    <div class="collage-item" data-index="0">
+                        <img src="images/GR1.jpg" alt="个人练习1">
+                    </div>
+                    <div class="collage-item" data-index="1">
+                        <img src="images/GR2.jpg" alt="个人练习2">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 品牌设计 - 拼图 -->
+            <div class="portfolio-category" data-category="brand">
+                <h3 class="category-title">品牌设计</h3>
+                <!-- 第1组：pp1-4上下各2张的垂直排列 -->
+                <div class="portfolio-collage brand-grid-vertical-2col">
+                    <div class="collage-item" data-index="0">
+                        <img src="images/pp1.png" alt="品牌1">
+                    </div>
+                    <div class="collage-item" data-index="1">
+                        <img src="images/pp2.png" alt="品牌2">
+                    </div>
+                    <div class="collage-item" data-index="2">
+                        <img src="images/pp3.png" alt="品牌3">
+                    </div>
+                    <div class="collage-item" data-index="3">
+                        <img src="images/pp4.png" alt="品牌4">
+                    </div>
+                </div>
+                <!-- 第2组：pp5-6横排，宽度与pp1-4一致 -->
+                <div class="portfolio-collage brand-grid-horizontal-2col">
+                    <div class="collage-item" data-index="4">
+                        <img src="images/pp5.png" alt="品牌5">
+                    </div>
+                    <div class="collage-item" data-index="5">
+                        <img src="images/pp6.png" alt="品牌6">
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI设计 - 拼图 -->
+            <div class="portfolio-category" data-category="ai">
+                <h3 class="category-title">AI设计</h3>
+                <div class="portfolio-collage ai-design-grid duo">
+                    <div class="collage-item" data-index="0">
+                        <img src="images/AI1.png" alt="AI1">
+                    </div>
+                    <div class="collage-item" data-index="1">
+                        <img src="images/AI2.png" alt="AI2">
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI视频 - 拼图 -->
+            <div class="portfolio-category" data-category="ai">
+                <h3 class="category-title">AI视频</h3>
+                <div class="portfolio-collage duo video-grid">
+                    <div class="collage-item video-item" data-index="0">
+                        <video src="images/ss1.mp4" muted loop playsinline></video>
+                    </div>
+                    <div class="collage-item video-item" data-index="1">
+                        <video src="images/ss2.mp4" muted loop playsinline></video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系区域 -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">CONTACT</span>
+                <h2 class="section-title">联系我</h2>
+                <p class="section-desc">期待与您的合作</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                    </div>
+                    <h3>电话</h3>
+                    <p>15108314090</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                    </div>
+                    <h3>邮箱</h3>
+                    <p>1371710119@qq.com</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h3>所在地</h3>
+                    <p>四川 · 成都</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">YHT DESIGN</span>
+                    <p>用心设计，创造价值</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">首页</a>
+                    <a href="#about">关于</a>
+                    <a href="#portfolio">作品</a>
+                    <a href="#contact">联系</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p> 杨浩通. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部 -->
+    <button class="back-to-top" id="backToTop" aria-label="返回顶部">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
